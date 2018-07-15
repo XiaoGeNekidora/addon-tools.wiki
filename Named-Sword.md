@@ -1,5 +1,5 @@
 # Named Sword
-A sword with unstable power.
+A sword with unstable power. Released in Post 5.11.
 # Usage
 It can be used as normal swords and there will be a tooltip tell you what's the damage addon. But it will break blocks in Creative modes, be careful. The damage depends on the sword's name and your username.
 # Formula
