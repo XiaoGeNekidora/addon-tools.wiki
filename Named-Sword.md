@@ -4,7 +4,7 @@ A sword with unstable power.
 It can be used as normal swords and there will be a tooltip tell you what's the damage addon. But it will break blocks in Creative modes, be careful. The damage depends on the sword's name and your username.
 # Formula
 We used hashing to find out the damage addon. The detailed code is shown belowm where _NamedSwordP _and _NamedSwordMod _ can be changed in Config file.
-`
+```java
          /**
 	 * Return the attack damage
 	 * @param playerIn 
@@ -30,6 +30,6 @@ We used hashing to find out the damage addon. The detailed code is shown belowm 
 		}
 		return hsh;
 	}
-`
+```
 # More
 It cannot be enchanted, but can be repaired.
