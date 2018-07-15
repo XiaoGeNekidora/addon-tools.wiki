@@ -3,7 +3,7 @@ A sword with unstable power.
 # Usage
 It can be used as normal swords and there will be a tooltip tell you what's the damage addon. But it will break blocks in Creative modes, be careful. The damage depends on the sword's name and your username.
 # Formula
-We used hashing to find out the damage addon. The detailed code is shown belowm where _NamedSwordP _and _NamedSwordMod _ can be changed in Config file.
+We used hashing to find out the damage addon. The detailed code is shown belowm where _NamedSwordP_ and _NamedSwordMod_ can be changed in Config file.
 ```java
          /**
 	 * Return the attack damage
