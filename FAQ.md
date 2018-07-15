@@ -16,3 +16,4 @@ So why you come here?
 Sorry,for i18n.English is only.But give you 你好,中国!
 # How can I get the jar file for Minecraft?
 Download it in Baidu netdisk in releases.Or you can compile them yourself! 👍 
+(if I am too lazy or I forget it, then there's no way :D)
