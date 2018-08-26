@@ -13,7 +13,11 @@ May you find an issue.Upload what you did or the crash-report if you can to Gith
 # I can't understand Github and Java!
 So why you come here?
 # I am Chinese!
-Sorry,for i18n.English is only.But give you 你好,中国!
+English is the only supported language. But you can translate it yourself!
 # How can I get the jar file for Minecraft?
 Download it in Baidu netdisk in releases.Or you can compile them yourself! 👍 
+I may consider adding it to curseforge... But later.
+# Will it support more Minecraft versions?
+Maybe not, sorry. Because I am too lazy to download new version and rewrite.
+
 (if I am too lazy or I forget it, then there's no way :D)
