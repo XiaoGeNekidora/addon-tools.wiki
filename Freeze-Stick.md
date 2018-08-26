@@ -1,3 +1,4 @@
+Added on 5.14
 # Usage
 Right click on an entity, all the AI on that entity will be cleared (for example: moving, attacking) .
 # Bug
