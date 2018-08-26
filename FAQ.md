@@ -4,7 +4,7 @@ Install NEI or TMI,then use the tools inside.I forgot them...
 The label of the achievements shows clearly.You can go to the game achievement panel and have a look.
 # Does it support other mods?
 May.Haven't test yet.
-# Does it support mutilplayer?
+# Does it support mutliplayer?
 Maybe not.
 # How to install?
 Search on the Internet.You may need a forge. This mod is **1.8 only** in Minecraft Java Edition.
